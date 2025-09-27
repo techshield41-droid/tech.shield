@@ -1,0 +1,258 @@
+<!DOCTYPE html>   
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tech Shield - Módulo Organizacional</title>
+
+  <!-- Fuentes Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- Iconos redes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- 🔹 Estilos internos -->
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: #0253a4;
+    }
+
+    header .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+    }
+
+    /* 🔹 Estilo general del módulo */
+    #organizacional {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    #organizacional h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 30px;
+      color: #ffffff;
+    }
+
+  
+    /* ---------- ORGANIGRAMA ---------- */
+    .organigrama {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 50px auto;
+    }
+
+    .nivel {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 20px 0;
+    }
+
+    .puesto {
+      background: #031d36;
+      border-radius: 15px;
+      padding: 15px 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      min-width: 150px;
+      transition: transform 0.3s ease;
+    }
+
+    .puesto:hover {
+      transform: scale(1.05);
+    }
+
+    .puesto h3 {
+      margin: 0;
+      color: #0d47a1;
+      font-size: 16px;
+    }
+
+    .puesto p {
+      margin: 5px 0 0;
+      font-size: 14px;
+      color: #ffffff;
+    }
+
+
+    /* 🔹 Cuadros de sostenibilidad y responsabilidad */
+    .contenedor-columnas {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      align-items: stretch;
+      margin-top: 40px;
+    }
+
+    .columna {
+      flex: 1;
+      background: #031d36;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      color: #fff;
+    }
+
+    .columna:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .columna h3 {
+      font-family: 'Montserrat', sans-serif;
+      color: #4cc9f0;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+    }
+
+    .columna p {
+      line-height: 1.6;
+      text-align: justify;
+    }
+
+    @media (max-width: 768px) {
+      .contenedor-columnas {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- 🔹 HEADER -->
+  <header>
+    <div class="logo">
+      <img src="img/logo.png" alt="Logo Tech Shield" />
+      <h1>Tech Shield</h1>
+    </div>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html#inicio">Inicio</a></li>
+
+        <li class="submenu-parent">
+          <a href="estrategico.html">Módulo Estratégico <i class="fas fa-caret-down"></i></a>
+          <ul class="submenu">
+            <li><a href="estrategico.html#mision">Misión</a></li>
+            <li><a href="estrategico.html#vision">Visión</a></li>
+            <li><a href="estrategico.html#objetivos">Objetivos</a></li>
+            <li><a href="estrategico.html#justificacion">Justificación</a></li>
+          </ul>
+        </li>
+
+        <li class="submenu-parent">
+          <a href="operacional.html">Módulo Operacional <i class="fas fa-caret-down"></i></a>
+          <ul class="submenu">
+            <li><a href="operacional.html#descripcion">Descripción del producto</a></li>
+            <li><a href="operacional.html#servicios">Servicios</a></li>
+            <li><a href="operacional.html#ventajas">Ventajas</a></li>
+          </ul>
+        </li>
+
+        <li class="submenu-parent">
+          <a href="organizacional.html">Módulo Organizacional <i class="fas fa-caret-down"></i></a>
+          <ul class="submenu">
+            <li><a href="#organigrama">Organigrama</a></li>
+            <li><a href="#sostenibilidad">Sostenibilidad</a></li>
+            <li><a href="#responsabilidad">Responsabilidad social</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+   <!-- 🔹 Módulo Organizacional -->
+  <section id="organizacional">
+    <h2 style="text-align:center; margin-top:40px;">Módulo Organizacional</h2>
+
+    <!-- Organigrama -->
+    <div class="organigrama" id="organigrama">
+      <div class="puesto"><h3>Gerente</h3><p>Sara Torres<br>Danna Pardo</p></div>
+
+      <div class="nivel">
+        <div class="puesto"><h3>Marketing</h3><p>Juan Diego López</p></div>
+        <div class="puesto"><h3>Financiera</h3><p>Sebastián Camacho</p></div>
+        <div class="puesto"><h3>Recursos Humanos</h3><p>Paula Sepúlveda</p></div>
+      </div>
+
+      <div class="nivel">
+        <div class="puesto"><h3>Logística</h3><p>Danna Pardo</p></div>
+        <div class="puesto"><h3>Diseño Gráfico</h3><p>Danna Pardo<br>Sara Torres</p></div>
+      </div>
+    </div>
+
+
+    <!-- Sostenibilidad y Responsabilidad -->
+    <div class="contenedor-columnas">
+      <div id="sostenibilidad" class="columna">
+        <h3>Sostenibilidad</h3>
+        <p>
+          En <strong>Tech Shield</strong> creemos que la tecnología debe crecer en armonía con el planeta. 
+          Por eso promovemos el <strong>reciclaje de equipos electrónicos</strong> y fomentamos la <strong>reparación en lugar del reemplazo</strong>, 
+          extendiendo la vida útil de los dispositivos y reduciendo la generación de residuos electrónicos.
+        </p>
+        <p>
+          También trabajamos en sensibilizar a nuestros clientes y aliados sobre la importancia de un consumo responsable, 
+          implementando prácticas de economía circular que disminuyen la huella ambiental y aportan al desarrollo sostenible.
+        </p>
+      </div>
+
+      <div id="responsabilidad" class="columna">
+        <h3>Responsabilidad Social</h3>
+        <p>
+          En <strong>Tech Shield</strong> entendemos que nuestro impacto va más allá de lo técnico. 
+          Participamos en <strong>proyectos comunitarios</strong>, ofrecemos <strong>capacitaciones gratuitas</strong> en el uso seguro de la tecnología 
+          y buscamos reducir la brecha digital en comunidades vulnerables.
+        </p>
+        <p>
+          Con estas acciones, no solo protegemos y damos mantenimiento a equipos, sino que también contribuimos al crecimiento 
+          y bienestar de la sociedad, haciendo de la tecnología una herramienta de inclusión y progreso.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Mascota con burbuja -->
+ <div class="mascota">
+    <div class="burbuja" id="toggleRedes">¡Conócenos!</div>
+    <img src="img/mascota iguana (2).png" alt="Mascota Iguana" />
+    <div class="redes" id="redes">
+      <a href="https://www.facebook.com/share/19Syh2dbN5/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/tech___shield/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/5731241664484" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+
+  <!-- 🔹 Footer -->
+  <footer>
+    <p>&copy; 2025 Tech Shield - Todos los derechos reservados</p>
+    <p>
+      Contáctanos: <a href="mailto:techshield41@gmail.com">techshield41@gmail.com</a>
+    </p>
+  </footer>
+
+  <script>
+    // 🔹 Mostrar/Ocultar redes
+    const toggleRedes = document.getElementById('toggleRedes');
+    const redes = document.getElementById('redes');
+
+    toggleRedes.addEventListener('click', () => {
+      redes.style.display = redes.style.display === 'flex' ? 'none' : 'flex';
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,384 @@
+<!DOCTYPE html>   
+<html lang="es">
+<head>
+  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tech Shield - Módulo Operacional</title>
+
+  <!-- Fuentes Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- Iconos redes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* Ajustar tamaño de la imagen del catálogo */
+    #slider-container img {
+      max-width: 1000px; /* tamaño más pequeño, ajusta según prefieras */
+      max-height: 900px;
+      width: auto;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border-radius: 8px; /* opcional, para bordes suaves */
+    }
+
+    /* Estilo para los botones de flecha */
+    #slider button {
+      background-color: rgba(0, 0, 0, 0.3); /* negro con transparencia */
+      border: none;
+      color: white;
+      font-size: 2rem;
+      padding: 0.3em 0.6em;
+      cursor: pointer;
+      border-radius: 50%;
+      transition: background-color 0.3s ease;
+      user-select: none;
+      position: relative;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    /* Cambiar fondo al pasar el mouse */
+    #slider button:hover {
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    /* Opcional: separar un poco las flechas del contenedor */
+    #prevBtn {
+      margin-right: 10px;
+    }
+
+    #nextBtn {
+      margin-left: 10px;
+    }
+
+    /* Para que el slider tenga flex y las flechas estén alineadas verticalmente */
+    #slider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <!-- 🔹 HEADER -->
+  <header>
+    <div class="logo">
+      <img src="img/logo.png" alt="Logo Tech Shield" />
+      <h1>Tech Shield</h1>
+    </div>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html#inicio">Inicio</a></li>
+
+        <li class="submenu-parent">
+          <a href="estrategico.html">Módulo Estratégico <i class="fas fa-caret-down"></i></a>
+          <ul class="submenu">
+            <li><a href="estrategico.html#mision">Misión</a></li>
+            <li><a href="estrategico.html#vision">Visión</a></li>
+            <li><a href="estrategico.html#objetivos">Objetivos</a></li>
+            <li><a href="estrategico.html#justificacion">Justificación</a></li>
+          </ul>
+        </li>
+
+        <li class="submenu-parent">
+          <a href="operacional.html">Módulo Operacional <i class="fas fa-caret-down"></i></a>
+          <ul class="submenu">
+            <li><a href="operacional.html#descripcion">Descripción del producto</a></li>
+            <li><a href="operacional.html#servicios">Servicios</a></li>
+            <li><a href="operacional.html#ventajas">Ventajas</a></li>
+          </ul>
+        </li>
+
+        <li class="submenu-parent">
+          <a href="organizacional.html">Módulo Organizacional <i class="fas fa-caret-down"></i></a>
+          <ul class="submenu">
+            <li><a href="organizacional.html#organigrama">Organigrama</a></li>
+            <li><a href="organizacional.html#sostenibilidad">Sostenibilidad</a></li>
+            <li><a href="organizacional.html#responsabilidad">Responsabilidad social</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+
+
+    <!-- Catálogo de imágenes con paginación -->
+    <section id="catalogo-imagenes">
+      <h3>Descripción del producto, Servicio </h3>
+      <div id="slider">
+        <button id="prevBtn" aria-label="Página anterior">&lt;</button>
+        <div id="slider-container">
+          <!-- Imagen se mostrará aquí -->
+        </div>
+        <button id="nextBtn" aria-label="Página siguiente">&gt;</button>
+      </div>
+      <p id="pageIndicator"></p>
+    </section>
+  </section>
+  <nav>
+  <ul>
+   
+
+<div class="advantages-section">
+  <div class="header" id="Ventajas">Ventajas de elegir Tech Shield</div>
+  
+
+  <div class="advantages-container">
+    <div class="advantage-box">
+      <div class="advantage-title">Innovación constante</div>
+      <div class="advantage-text">
+        Nos mantenemos a la vanguardia en tendencias y herramientas tecnológicas para garantizar que tu empresa siempre esté un paso adelante.
+      </div>
+    </div>
+
+    <div class="advantage-box">
+      <div class="advantage-title">Soporte especializado 24/7</div>
+      <div class="advantage-text">
+        Nuestro equipo de profesionales está disponible en todo momento para resolver tus inquietudes y garantizar la continuidad de tus operaciones.
+      </div>
+    </div>
+
+    <div class="advantage-box">
+      <div class="advantage-title">Soluciones personalizadas</div>
+      <div class="advantage-text">
+        Adaptamos cada servicio a las necesidades de tu empresa, asegurando eficiencia, productividad y reducción de costos.
+      </div>
+    </div>
+
+    <div class="advantage-box">
+      <div class="advantage-title">Alta seguridad digital y física</div>
+      <div class="advantage-text">
+        Protegemos tu información, equipos y espacios con sistemas robustos que cumplen los más altos estándares de seguridad.
+      </div>
+    </div>
+
+    <div class="advantage-box">
+      <div class="advantage-title">Optimización de recursos</div>
+      <div class="advantage-text">
+        Nuestras estrategias permiten ahorrar tiempo, energía y dinero, sin perder calidad en los resultados.
+      </div>
+    </div>
+
+    <div class="advantage-box">
+      <div class="advantage-title">Compromiso con la sostenibilidad</div>
+      <div class="advantage-text">
+        Implementamos prácticas responsables con el medio ambiente, ayudando a tu empresa a ser más competitiva y sostenible.
+      </div>
+    </div>
+  </div>
+</div>
+</ul>
+</nav>
+
+<style>
+ .header {
+  text-align: center;
+  font-size: 3.5rem;
+  font-weight: bold;
+ 
+ -webkit-text-fill-color: #78abd5;
+  margin-bottom: 50px;
+}
+
+  .advantages-section {
+    max-width: 1200px;
+    margin: 50px auto;
+    color: #194c7c;
+    padding: 20px;
+  }
+
+  .header {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #194c7c;
+    margin-bottom: 60px;
+  }
+
+  .advantages-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+
+  .advantage-box {
+    background: #031d3594 !important; 
+    color: #ffffff !important;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .advantage-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+  }
+
+  .advantage-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #ffffff !important;
+    margin-bottom: 10px;
+  }
+
+  .advantage-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #f1f1f1 !important;
+  }
+
+  /* responsive */
+  @media (max-width: 900px) {
+    .advantages-container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 600px) {
+    .advantages-container {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+  <!-- 🔹 Mascota con burbuja -->
+ <div class="mascota">
+    <div class="burbuja" id="toggleRedes">¡Conócenos!</div>
+    <img src="img/mascota iguana (2).png" alt="Mascota Iguana" />
+    <div class="redes" id="redes">
+      <a href="https://www.facebook.com/share/19Syh2dbN5/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/tech___shield/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/5731241664484" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+
+  <!-- 🔹 Footer -->
+  <footer>
+    <p>&copy; 2025 Tech Shield - Todos los derechos reservados</p>
+    <p>
+      Contáctanos: <a href="mailto:techshield41@gmail.com">techshield41@gmail.com</a>
+    </p>
+  </footer>
+
+  <script>
+    // 🔹 Mostrar/Ocultar redes
+    const toggleRedes = document.getElementById('toggleRedes');
+    const redes = document.getElementById('redes');
+
+    toggleRedes.addEventListener('click', () => {
+      redes.style.display = redes.style.display === 'flex' ? 'none' : 'flex';
+    });
+  </script>
+
+  <script>
+    // Catálogo de imágenes - slider simple
+    const catalogoImagenes = [
+      'img/1.png',
+      'img/2.jpg',
+      'img/3.png',
+      'img/4.png',
+      'img/5.png',
+      'img/6.png',
+      'img/7.png',
+      'img/8.png',
+      'img/9.jpg',
+      'img/10.png'
+      // agrega aquí todas las imágenes que tengas
+    ];
+
+    const sliderContainer = document.getElementById('slider-container');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const pageIndicator = document.getElementById('pageIndicator');
+
+    let paginaActual = 0;
+
+    function mostrarImagen(indice) {
+      if (indice < 0) indice = catalogoImagenes.length - 1;
+      if (indice >= catalogoImagenes.length) indice = 0;
+      paginaActual = indice;
+
+      sliderContainer.innerHTML = '';
+
+      const img = document.createElement('img');
+      img.src = catalogoImagenes[paginaActual];
+      img.alt = `Catálogo página ${paginaActual + 1}`;
+      sliderContainer.appendChild(img);
+
+      pageIndicator.textContent = `Página ${paginaActual + 1} de ${catalogoImagenes.length}`;
+    }
+
+    prevBtn.addEventListener('click', () => mostrarImagen(paginaActual - 1));
+    nextBtn.addEventListener('click', () => mostrarImagen(paginaActual + 1));
+
+    mostrarImagen(0);
+  </script>
+  <style>
+  .advantages-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  .advantage-box {
+    background: #f9faff;
+    border: 2px solid #005f99;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,95,153,0.15);
+    flex: 1 1 280px;
+    padding: 20px 25px;
+    color: #003d66;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: transform 0.3s ease;
+  }
+  .advantage-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 16px rgba(0,95,153,0.3);
+  }
+  .advantage-icon {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+  }
+  .advantage-title {
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #007acc;
+    padding-bottom: 6px;
+  }
+  .advantage-text {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #004a80;
+  }
+  .header {
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #002b4f;
+    margin-bottom: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+</style>
+
+</body>
+</html>
